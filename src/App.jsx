@@ -1,3 +1,4 @@
+import taraRitualsPreview from './assets/work-tara-rituals.jpg';
 import midanoPreview from './assets/work-midano.jpg';
 import ivanaBeautyPreview from './assets/work-ivana-beauty.jpg';
 import obcerstveniePreview from './assets/work-rychle-obcerstvenie.jpg';
@@ -293,6 +294,13 @@ const workGroups = [
         text: 'Web kozmetického salónu v Michalovciach s ponukou ošetrení, cenníkom, fotogalériou a telefonickým objednaním.',
         url: 'https://www.ivanabeauty.sk/',
         image: ivanaBeautyPreview,
+      },
+      {
+        title: 'Tara Beauty Rituals',
+        label: 'Kozmetický salón',
+        text: 'Web kozmetického salónu v Partizánskom s ponukou pleťových ošetrení a masáží, cenníkom a kontaktom na rezerváciu termínu.',
+        url: 'https://www.tararituals.sk/',
+        image: taraRitualsPreview,
       },
     ],
   },
