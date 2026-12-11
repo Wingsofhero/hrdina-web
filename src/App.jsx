@@ -32,6 +32,8 @@ import therapyCenterAlennPreview from './assets/work-therapy-center-alenn.jpg';
 import velmaatPreview from './assets/work-velmaat.jpg';
 import wandaGalanPreview from './assets/work-wanda-galan.jpg';
 import zumpyPodpolaniePreview from './assets/work-zumpy-podpolanie.jpg';
+import wokerLevocaPreview from './assets/work-woker-levoca.jpg';
+import cheknitoGaragePreview from './assets/work-cheknito-garage.jpg';
 
 const services = [
   {
@@ -104,6 +106,14 @@ const workGroups = [
     id: 'autoservisy',
     title: 'Autoservisy a autolakovne',
     works: [
+      {
+        title: 'CHEK-NI-TO GARAGE',
+        label: 'Autoservis a pneuservis',
+        text: 'Web autoservisu v Lozorne s prehľadom služieb, galériou opráv, kontaktom a navigáciou do dielne.',
+        url: 'https://www.cheknitogarage.sk/',
+        image: cheknitoGaragePreview,
+        containPreview: true,
+      },
       {
         title: 'BK Profilak',
         label: 'Autolakovňa a autoservis',
@@ -360,8 +370,16 @@ const workGroups = [
   },
   {
     id: 'cukrarne-a-obcerstvenie',
-    title: 'Cukrárne a občerstvenie',
+    title: 'Reštaurácie, cukrárne a občerstvenie',
     works: [
+      {
+        title: 'Woker Levoča',
+        label: 'Wok a sushi',
+        text: 'Web prevádzky v Levoči s jedálnym lístkom, košíkom, informáciami o osobnom odbere a kontaktom.',
+        url: 'https://www.wokerlevoca.sk/',
+        image: wokerLevocaPreview,
+        containPreview: true,
+      },
       {
         title: 'Cukráreň Palmar',
         label: 'Cukrárenská výroba',
@@ -551,7 +569,7 @@ function App() {
                     {group.works.map((work) => (
                       <article className="work-card" key={work.url}>
                         <a
-                          className="work-preview"
+                          className={`work-preview${work.containPreview ? ' work-preview-contained' : ''}`}
                           href={work.url}
                           target="_blank"
                           rel="noreferrer"

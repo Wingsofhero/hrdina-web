@@ -491,6 +491,14 @@ h4 {
   transform: scale(1.025);
 }
 
+.work-preview-contained {
+  padding: 6%;
+}
+
+.work-preview-contained img {
+  object-fit: contain;
+}
+
 .work-content {
   display: grid;
   gap: 10px;
